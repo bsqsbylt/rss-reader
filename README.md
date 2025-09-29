@@ -1,5 +1,5 @@
 # RSS阅读器
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/bsqsbylt/rss-reader)
 A minimalist, elegant, and fast RSS feed reader powered by Cloudflare Workers.
 RSS阅读器 is a minimalist, elegant, and high-performance RSS feed reader designed for a serene and focused reading experience. Built entirely on the Cloudflare serverless stack, it leverages the edge network for unparalleled speed. The application features a clean, multi-panel interface: a sidebar for managing RSS subscriptions, a central panel for listing articles from a selected feed, and a main content area that provides a clutter-free, reader-mode view of the selected article. Users can effortlessly add, view, and remove their favorite RSS feeds. All subscription data is persistently stored using Cloudflare's Durable Objects, ensuring a seamless experience across sessions. The design philosophy is 'less is more', emphasizing typography, generous white space, and subtle micro-interactions to create a visually stunning and intuitive application.
 ## Key Features
@@ -46,7 +46,7 @@ Deploying RSS阅读器 to the Cloudflare global network is a single command.
     ```
 This command will build the React frontend, bundle the worker code, and deploy everything to your Cloudflare account using Wrangler.
 Alternatively, you can deploy directly from your GitHub repository with a single click.
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/bsqsbylt/rss-reader)
 ## 部署指南 (Deployment Guide in Chinese)
 将 RSS阅读器 部署到 Cloudflare 全球网络非常简单，只需一个命令。
 1.  **构建并部署应用程序：**
@@ -55,7 +55,7 @@ Alternatively, you can deploy directly from your GitHub repository with a single
     ```
 此命令将构建 React 前端，打包 Worker 代码，并使用 Wrangler 将所有内容部署到您的 Cloudflare 帐户。
 或者，您也可以一键从您的 GitHub 仓库直��部署。
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/bsqsbylt/rss-reader)
 ## Project Structure
 -   `src/`: Contains the React frontend application.
     -   `pages/`: Main application views/pages.
